@@ -1,0 +1,7 @@
+ <?php 
+ $primeironome = "rabicho";
+ $sobrenome = "souza";
+
+ echo $primeironome . " " . $sobrenome;
+
+ ?>
